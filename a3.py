@@ -9,7 +9,7 @@ def second_largest(arr,size):
   if second==0:
     print("There is no second largest number.")
   else:
-    print(second)
+    print("Second largest element in array: ",second)
 arr=[7,1,2,3,8,9,6,1,0]
 size=len(arr)
 second_largest(arr,size)
